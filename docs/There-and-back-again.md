@@ -8,7 +8,7 @@
 
 ## Abstract
 
-What connects an intentionally unpatched 8-bit Parisian cabaret pinball game with an 8-pixel flipper gap to a four-repository deterministic software architecture? Everything, if you pay attention to how geometry, acoustics, and human gatekeeping collide. This preprint traces the engineering and artistic evolution from [*Moulin-Rouge-8Bit-Pinball*](https://github.com)—a campy time capsule of raw square waves and immortal silver balls—to the structured, integer-only ecosystem mapped in the [*NDH-Meta-Systems* Roadmap](https://github.com). Along the way, it examines why contemporary art and publishing institutions struggle to distinguish automated spam from deterministic cognitive prosthetics, proving that while fixed-point math never drifts, cultural discourse almost always does.
+What connects an intentionally unpatched 8-bit Parisian cabaret pinball game with an 8-pixel flipper gap to a four-repository deterministic software architecture? Everything, if you pay attention to how geometry, acoustics, and human gatekeeping collide. This preprint traces the engineering and artistic evolution from [*Moulin-Rouge-8Bit-Pinball*](https://github.com/Borealiscodes/Moulin-Rouge-8Bit-Pinball)—a campy time capsule of raw square waves and immortal silver balls—to the structured, integer-only ecosystem mapped in the [*NDH-Meta-Systems* Roadmap](https://github.com/Borealiscodes/NDH-Meta-Systems/blob/main/Staging/Roadmap.md). Along the way, it examines why contemporary art and publishing institutions struggle to distinguish automated spam from deterministic cognitive prosthetics, proving that while fixed-point math never drifts, cultural discourse almost always does.
 
 ---
 

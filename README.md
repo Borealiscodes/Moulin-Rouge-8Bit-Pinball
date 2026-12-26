@@ -1,3 +1,11 @@
+> **🎪 Live Specimen Deployed:** [**Launch Moulin Rouge 8-Bit Pinball on GitHub Pages**](https://borealiscodes.github.io/Moulin-Rouge-8Bit-Pinball/) *(Turn your volume down first!)*
+>
+> **🔬 Field Notes & Lessons Extracted for `starlight-bank` (2D Pool):**
+> * **Explicit Radius-vs.-Gap Budgets:** Leaving an `8 px` flipper gap for a `20 px` ball proved that arcade collision math needs explicit clearance invariants (`gap > 2 * ballRadius` for drains, and `pocketRadius > ballRadius` for `starlight-bank` corner/side pockets) verified in `node --test` before rendering.
+> * **Layered Living-Canvas Scene Budgets:** Separating background theatrical ambience (rotating windmill blades, sweeping spotlights) from high-contrast foreground playfield entities kept the ball readable without visual clutter—a direct template for rendering `starlight-bank`'s calm slate-indigo felt, subtle mirror-room lattices, and crisp cue/object balls.
+> * **Why the `<= 850 Hz` Audio Ceiling Exists:** Surviving raw, unfiltered `2 kHz–5 kHz` Fourier square-wave odd harmonics here is the exact reason `starlight-bank` enforces a hard `<= 850 Hz` low-pass ceiling and stepped D-minor pentatonic plucks.
+
+
 > ### 🚨 MASSIVE DISCLAIMER: LEARNING EXERCISE, CAMPY AI TIME CAPSULE & MATHEMATICAL SPECIMEN (`v1.0.0`)
 > 
 > **PLEASE READ BEFORE PLAYING OR LISTENING:**
